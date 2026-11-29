@@ -227,6 +227,7 @@ button{
     font-size: 1.3em;
 }
 #DEV_Body {
+    
     overflow: hidden;
 }
 
@@ -305,7 +306,19 @@ button{
     font-size: larger;
     font-weight: 700;
 }
-
+li {
+    height: fit-content;
+    
+}
+#DEV_Body {
+    font-size: 60%;   
+    overflow: hidden;
+}
+.Checkbox{
+    scale: 30%;
+    float: right;
+    
+}
 
 
 
