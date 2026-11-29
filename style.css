@@ -59,12 +59,19 @@ button{
     
 }
 #headerLanding{
+    letter-spacing: 20px;
     color:red;
-    font-family: "Roboto Condensed";
+    font-family: "Roboto";
     font-weight: 900;
     font-size: 4em;
     margin-bottom: 0;
     
+}
+#sloganLanding{
+    color: #a55775;
+    font-family: Roboto;
+    font-weight: 600;
+    letter-spacing: 3px;
 }
 #paragraphLanding{
     
