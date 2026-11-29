@@ -1,0 +1,46 @@
+<svg width="1275" height="1098" viewBox="0 0 1275 1098" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g filter="url(#filter0_d_79_19)">
+<use xlink:href="#stroke0_79_19" fill="url(#paint0_radial_79_19)" shape-rendering="crispEdges"/>
+<mask id="stroke1_79_19" fill="white">
+<use xlink:href="#stroke0_79_19"/>
+</mask>
+<path d="M140.4 1018.4H1135.4C1168.54 1018.4 1195.4 991.537 1195.4 958.4L1195.4 215.4C1195.4 140.289 1134.51 79.4 1059.4 79.4H215.4C140.289 79.4 79.3999 140.289 79.3999 215.4V957.4C79.3999 991.089 106.711 1018.4 140.4 1018.4Z" stroke-width="2" stroke="url(#paint1_linear_79_19)" shape-rendering="crispEdges" mask="url(#stroke1_79_19)"/>
+</g>
+<use xlink:href="#stroke2_79_19" fill="url(#paint2_linear_79_19)"/>
+<mask id="stroke3_79_19" fill="white">
+<use xlink:href="#stroke2_79_19"/>
+</mask>
+<path d="M152.4 999.9H1122.4C1155.54 999.9 1182.4 973.037 1182.4 939.9V232.4C1182.4 160.603 1124.2 102.4 1052.4 102.4H222.4C150.603 102.4 92.3999 160.603 92.3999 232.4V939.9C92.3999 973.037 119.263 999.9 152.4 999.9Z" stroke-width="2" stroke="url(#paint3_linear_79_19)" mask="url(#stroke3_79_19)"/>
+<defs>
+<filter id="filter0_d_79_19" x="-9.91821e-05" y="-7.62939e-06" width="1274.8" height="1097.8" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="39.7"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.3 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_79_19"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_79_19" result="shape"/>
+</filter>
+<radialGradient id="paint0_radial_79_19" cx="0" cy="0" r="1" gradientTransform="matrix(1039.72 192.202 -143.688 2203.29 637.4 192.12)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#9F4B59"/>
+<stop offset="1" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="paint1_linear_79_19" x1="637.4" y1="59.3893" x2="637.4" y2="1552.18" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF1E00" stop-opacity="0.32"/>
+<stop offset="1" stop-color="#666666" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint2_linear_79_19" x1="637.4" y1="102.4" x2="637.4" y2="1513.39" gradientUnits="userSpaceOnUse">
+<stop/>
+<stop offset="0.775329" stop-color="#110000"/>
+<stop offset="1" stop-color="#240C0F" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint3_linear_79_19" x1="818.9" y1="-268.274" x2="844.047" y2="1543.79" gradientUnits="userSpaceOnUse">
+<stop stop-color="#A18CFF"/>
+<stop offset="0.594607"/>
+<stop offset="1" stop-color="#230B0E" stop-opacity="0"/>
+</linearGradient>
+<path id="stroke0_79_19" d="M79.3999 215.4C79.3999 140.289 140.289 79.4 215.4 79.4H1059.4C1134.51 79.4 1195.4 140.289 1195.4 215.4V958.4C1195.4 991.537 1168.54 1018.4 1135.4 1018.4H140.4C106.711 1018.4 79.3999 991.089 79.3999 957.4V215.4Z"/>
+<path id="stroke2_79_19" d="M92.3999 232.4C92.3999 160.603 150.603 102.4 222.4 102.4H1052.4C1124.2 102.4 1182.4 160.603 1182.4 232.4V939.9C1182.4 973.037 1155.54 999.9 1122.4 999.9H152.4C119.263 999.9 92.3999 973.037 92.3999 939.9V232.4Z"/>
+</defs>
+</svg>
